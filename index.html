@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner Financeiro 2027: organize seu dinheiro no ano novo</title>
+<meta name="description" content="Planner imprimível + planilha automática para organizar o orçamento, sair das dívidas e guardar R$ 5.050 em 2027.">
+<!-- COLE AQUI O CÓDIGO DO PIXEL DO META (PageView) -->
+<style>
+  :root { --g:#1F6F5C; --g2:#3E9C84; --y:#F2C14E; --bg:#fffdf8; --t:#1d2b27; --m:#5b6b65; --l:#E8F3EF; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--t); background:var(--bg); line-height:1.55; }
+  img { max-width:100%; display:block; }
+  .wrap { max-width:1060px; margin:0 auto; padding:0 20px; }
+  h1,h2,h3 { line-height:1.12; letter-spacing:-.02em; margin:0 0 14px; }
+  h2 { font-size:clamp(26px,4vw,38px); }
+  section { padding:64px 0; }
+  .btn { display:inline-block; background:var(--y); color:#1d2b27; font-weight:800; font-size:18px; text-decoration:none; padding:18px 34px; border-radius:12px; box-shadow:0 6px 0 #c89a2c; transition:transform .1s, box-shadow .1s; text-align:center; }
+  .btn:hover { transform:translateY(2px); box-shadow:0 4px 0 #c89a2c; }
+  .btn small { display:block; font-weight:500; font-size:13px; margin-top:2px; }
+  .pill { display:inline-block; border:1px solid var(--y); color:var(--y); border-radius:99px; padding:5px 14px; font-size:13px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:18px; }
+  /* hero */
+  .hero { background:var(--g); color:#fff; padding:56px 0 70px; }
+  .hero .wrap { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; }
+  .hero h1 { font-size:clamp(34px,5.4vw,58px); }
+  .hero h1 em { font-style:normal; color:var(--y); }
+  .hero p { font-size:19px; color:#dcebe6; margin:0 0 26px; }
+  .hero ul { list-style:none; padding:0; margin:0 0 30px; display:grid; gap:8px; }
+  .hero li::before { content:"✓"; color:var(--y); font-weight:800; margin-right:10px; }
+  .stack { position:relative; height:440px; }
+  .stack img { position:absolute; width:62%; border-radius:6px; box-shadow:0 20px 40px rgba(0,0,0,.35); }
+  .stack img:nth-child(1) { left:0; top:30px; transform:rotate(-6deg); }
+  .stack img:nth-child(2) { right:0; top:50px; transform:rotate(5deg); }
+  .stack img:nth-child(3) { left:19%; top:0; z-index:2; }
+  .safe { font-size:14px; color:#a8cfc4; margin-top:14px; }
+  /* dor */
+  .dor { background:#fff; }
+  .dor .grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:24px; }
+  .dor .item { background:var(--bg); border:1px solid #eee7d6; border-radius:12px; padding:16px 18px; }
+  .center { text-align:center; }
+  .lead { font-size:19px; color:var(--m); max-width:720px; margin:0 auto; }
+  /* módulos */
+  .mods { display:grid; gap:18px; margin-top:34px; }
+  .mod { display:grid; grid-template-columns:200px 1fr; gap:26px; align-items:center; background:#fff; border:1px solid #e5eeea; border-radius:16px; padding:20px; }
+  .mod img { border-radius:6px; box-shadow:0 6px 18px rgba(0,0,0,.12); }
+  .mod .n { color:var(--g2); font-weight:800; font-size:13px; letter-spacing:.1em; text-transform:uppercase; }
+  .mod h3 { font-size:24px; margin:4px 0 8px; }
+  .mod p { margin:0; color:var(--m); }
+  .bonus { border:2px dashed var(--y); background:#fffaf0; }
+  .bonus .xl { background:var(--g); color:#fff; border-radius:10px; padding:20px; font-family:ui-monospace, monospace; font-size:13px; line-height:1.8; }
+  .bonus .xl b { color:var(--y); }
+  /* como funciona */
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:30px; }
+  .step { background:#fff; border-radius:14px; padding:22px; border:1px solid #e5eeea; }
+  .step b { display:inline-flex; width:36px; height:36px; border-radius:50%; background:var(--g); color:#fff; align-items:center; justify-content:center; margin-bottom:10px; }
+  /* oferta */
+  .oferta { background:var(--g); color:#fff; }
+  .card { background:#fff; color:var(--t); border-radius:20px; max-width:520px; margin:30px auto 0; padding:34px 30px; box-shadow:0 20px 50px rgba(0,0,0,.25); }
+  .card ul { list-style:none; padding:0; margin:0 0 22px; }
+  .card li { padding:10px 0; border-bottom:1px solid #eef2f0; display:flex; gap:10px; }
+  .card li::before { content:"✓"; color:var(--g2); font-weight:800; }
+  .price { text-align:center; margin:10px 0 20px; }
+  .price .v { font-size:54px; font-weight:900; color:var(--g); letter-spacing:-.03em; }
+  .price .s { color:var(--m); font-size:15px; }
+  .card .btn { width:100%; }
+  .pay { text-align:center; font-size:13px; color:var(--m); margin-top:12px; }
+  /* garantia */
+  .gar { display:flex; gap:24px; align-items:center; max-width:760px; margin:0 auto; background:#fff; border-radius:16px; padding:26px; border:1px solid #e5eeea; }
+  .selo { flex:0 0 110px; height:110px; border-radius:50%; background:var(--y); display:flex; flex-direction:column; align-items:center; justify-content:center; font-weight:900; font-size:34px; line-height:1; }
+  .selo span { font-size:12px; font-weight:700; }
+  /* faq */
+  details { background:#fff; border:1px solid #e5eeea; border-radius:12px; padding:16px 20px; margin-bottom:10px; max-width:760px; margin-left:auto; margin-right:auto; }
+  summary { font-weight:700; cursor:pointer; }
+  details p { margin:10px 0 0; color:var(--m); }
+  footer { padding:30px 0 90px; text-align:center; font-size:13px; color:var(--m); }
+  .sticky { position:fixed; left:0; right:0; bottom:0; background:rgba(255,253,248,.96); border-top:1px solid #eee7d6; padding:10px 16px; display:none; z-index:10; }
+  .sticky .btn { width:100%; padding:14px; font-size:16px; }
+  @media (max-width:820px) {
+    .hero .wrap { grid-template-columns:1fr; }
+    .stack { height:300px; max-width:420px; margin:10px auto 0; width:100%; }
+    .hero { padding:36px 0 50px; }
+    .dor .grid, .steps { grid-template-columns:1fr; }
+    .mod { grid-template-columns:1fr; }
+    .mod img { max-width:220px; margin:0 auto; }
+    .gar { flex-direction:column; text-align:center; }
+    .sticky { display:block; }
+    section { padding:48px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="pill">Edição 2027</div>
+      <h1>Comece 2027 sabendo <em>para onde vai cada real</em> do seu salário</h1>
+      <p>O Planner Financeiro 2027 é um kit pronto para você organizar o orçamento, sair das dívidas e guardar dinheiro, mesmo que nunca tenha conseguido antes.</p>
+      <ul>
+        <li>Planner com 31 páginas para imprimir ou usar no tablet</li>
+        <li>Planilha que faz as contas sozinha (Excel e Google Sheets)</li>
+        <li>Desafio dos 100 envelopes: R$ 5.050 guardados no ano</li>
+      </ul>
+      <a class="btn" href="#oferta">QUERO ORGANIZAR MEU 2027<small>Acesso imediato por e-mail</small></a>
+      <div class="safe">🔒 Compra segura · Garantia de 7 dias</div>
+    </div>
+    <div class="stack">
+      <img src="img/pag9.jpg" alt="Página de orçamento mensal do planner">
+      <img src="img/pag29.jpg" alt="Página do desafio dos 100 envelopes">
+      <img src="img/pag0.jpg" alt="Capa do Planner Financeiro 2027">
+    </div>
+  </div>
+</header>
+
+<section class="dor">
+  <div class="wrap center">
+    <h2>Você se identifica com alguma dessas?</h2>
+    <div class="grid" style="text-align:left">
+      <div class="item">😩 O salário cai e, poucos dias depois, já não sabe onde foi parar.</div>
+      <div class="item">💳 A fatura do cartão sempre vem maior do que você esperava.</div>
+      <div class="item">📅 Todo começo de ano promete que vai guardar dinheiro, mas não sai do papel.</div>
+      <div class="item">😬 Um imprevisto qualquer vira uma dívida nova.</div>
+    </div>
+    <p class="lead" style="margin-top:28px">O problema quase nunca é quanto você ganha. É não ter um método simples para acompanhar o dinheiro. É exatamente isso que o planner te dá.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center">
+      <h2>O que você recebe</h2>
+      <p class="lead">5 módulos que seguem a ordem certa: entender, organizar, quitar, proteger e guardar.</p>
+    </div>
+    <div class="mods">
+      <div class="mod"><img src="img/pag5.jpg" alt="Calendário 2027"><div><div class="n">Módulo 1</div><h3>Meu ano financeiro</h3><p>Diagnóstico de onde você está hoje, página de metas com valor e prazo, calendário 2027 e controle de contas fixas e vencimentos.</p></div></div>
+      <div class="mod"><img src="img/pag8.jpg" alt="Método 50/30/20"><div><div class="n">Módulo 2</div><h3>Orçamento mês a mês</h3><p>O método 50/30/20 explicado de forma simples e 12 páginas mensais, de janeiro a dezembro, com previsto, real e saldo do mês.</p></div></div>
+      <div class="mod"><img src="img/pag9.jpg" alt="Orçamento mensal"><div><div class="n">Módulo 3</div><h3>Saindo das dívidas</h3><p>O método bola de neve passo a passo, um quadro para listar todas as dívidas e um tracker visual para pintar a cada R$ 100 pagos.</p></div></div>
+      <div class="mod"><img src="img/pag24.jpg" alt="Acompanhamento de metas"><div><div class="n">Módulo 4</div><h3>Reserva de emergência e metas</h3><p>Calcule quanto de reserva você precisa, saiba o que é ou não é emergência e acompanhe cada meta com barras de progresso.</p></div></div>
+      <div class="mod"><img src="img/pag29.jpg" alt="Desafio dos 100 envelopes"><div><div class="n">Módulo 5</div><h3>Desafio dos 100 envelopes</h3><p>100 envelopes, de R$ 1 a R$ 100. Você escolhe a ordem e risca cada um que guardar. No fim do ano, são R$ 5.050.</p></div></div>
+      <div class="mod bonus"><div class="xl">📊 Planilha Financeira 2027<br><b>✓</b> Orçamento anual<br><b>✓</b> Gastos do dia a dia<br><b>✓</b> Controle de dívidas<br><b>✓</b> Metas<br><b>✓</b> Desafio 100 envelopes</div><div><div class="n">Bônus incluso</div><h3>Planilha automática</h3><p>Preencha as células amarelas e ela calcula totais, saldo, quanto guardar por mês e qual dívida quitar primeiro. Funciona no Excel e no Google Sheets, inclusive no celular.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap center">
+    <h2>Como funciona</h2>
+    <div class="steps" style="text-align:left">
+      <div class="step"><b>1</b><h3>Compre</h3><p>Pagamento por Pix ou cartão. O acesso chega no seu e-mail na hora.</p></div>
+      <div class="step"><b>2</b><h3>Baixe</h3><p>Baixe o PDF e a planilha. Imprima ou use no celular e no tablet.</p></div>
+      <div class="step"><b>3</b><h3>Use 15 min por semana</h3><p>Preencha o mês, anote os gastos e marque seus envelopes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="wrap center">
+    <h2>Seu 2027 organizado por menos que um lanche</h2>
+    <div class="card">
+      <ul style="text-align:left">
+        <li>Planner Financeiro 2027 (31 páginas em PDF)</li>
+        <li>12 páginas de orçamento mensal</li>
+        <li>Método bola de neve para sair das dívidas</li>
+        <li>Desafio dos 100 envelopes (R$ 5.050)</li>
+        <li>Bônus: Planilha automática (Excel e Google Sheets)</li>
+        <li>Acesso imediato e para sempre</li>
+      </ul>
+      <div class="price">
+        <div class="s">Pagamento único</div>
+        <div class="v">R$ 19,90</div>
+        <div class="s">no Pix ou no cartão</div>
+      </div>
+      <a class="btn" href="#oferta">QUERO MEU PLANNER AGORA<small>Acesso imediato por e-mail</small></a>
+      <div class="pay">🔒 Pagamento processado com segurança · Pix · Cartão</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="gar">
+      <div class="selo">7<span>DIAS</span></div>
+      <div><h3>Garantia de 7 dias</h3><p style="margin:0;color:var(--m)">Se você não gostar do material por qualquer motivo, é só pedir o reembolso em até 7 dias após a compra e devolvemos 100% do valor. Sem perguntas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="center">Perguntas frequentes</h2>
+    <details><summary>Como recebo o material?</summary><p>Logo após a confirmação do pagamento, você recebe no e-mail o acesso à área de membros, onde baixa o PDF e a planilha. No Pix, a confirmação leva poucos minutos.</p></details>
+    <details><summary>Preciso imprimir?</summary><p>Não. Você pode imprimir em casa ou numa gráfica, ou usar no tablet com apps de anotação. A planilha funciona no computador e no celular.</p></details>
+    <details><summary>Preciso entender de finanças?</summary><p>Não. Tudo é explicado em linguagem simples, com exemplos. Se você sabe somar, consegue usar.</p></details>
+    <details><summary>Funciona para quem está endividado?</summary><p>Sim. O Módulo 3 é inteiro sobre isso: como listar, priorizar e quitar as dívidas uma a uma.</p></details>
+    <details><summary>É uma assinatura?</summary><p>Não. É pagamento único, e o material é seu para sempre.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Planner Financeiro 2027 · Material educativo, não constitui recomendação de investimento.<br>
+    Dúvidas: responda o e-mail de confirmação da sua compra.
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn" href="#oferta">QUERO MEU PLANNER · R$ 19,90</a></div>
+</body>
+</html>
